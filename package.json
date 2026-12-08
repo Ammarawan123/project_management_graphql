@@ -1,0 +1,27 @@
+{
+  "name": "project-mgt-graphql",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "colors": "^1.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.11.0",
+    "mongoose": "^9.13.2",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "dotenv": "^18.0.10",
+    "nodemon": "^3.1.14"
+  }
+}
